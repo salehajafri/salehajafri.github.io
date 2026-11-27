@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 <h2>Job Market Paper</h2>
+
 {% assign jmpapers = site.publications | where: "category", "jmp" %}
 {% for p in jmpapers %}
   <article class="pub">
@@ -22,27 +23,23 @@ author_profile: true
   </article>
 {% endfor %}
 
-
 <hr />
 
 <h2>Working Papers</h2>
+
 {% assign wpapers = site.publications | where: "category", "working" %}
 {% for p in wpapers %}
   <article class="pub">
     <p>
       <strong>{{ p.title }}</strong>
       {% if p.authors %}
+        <br/>
         <em>{{ p.authors }}</em>
       {% endif %}
     </p>
     <ul>
       <li><a href="#" class="abstract-toggle">Abstract</a></li>
-      {% if p.paperurl %}
-        <li><a href="{{ p.paperurl | relative_url }}">Full Paper (PDF)</a></li>
-      {% endif %}
-      {% if p.slidesurl %}
-        <li><a href="{{ p.slidesurl | relative_url }}">Slides</a></li>
-      {% endif %}
+      <li>PDF available upon request</li>
     </ul>
     <div class="abstract-text" style="display:none;">
       {{ p.abstract | markdownify }}
@@ -56,7 +53,9 @@ document.addEventListener("DOMContentLoaded", function() {
     link.addEventListener("click", function(e) {
       e.preventDefault();
       var abs = this.closest("article").querySelector(".abstract-text");
-      abs.style.display = abs.style.display === "none" ? "block" : "none";
+      var show = abs.style.display === "none";
+      abs.style.display = show ? "block" : "none";
+      this.textContent = show ? "Hide Abstract" : "Abstract";
     });
   });
 });
