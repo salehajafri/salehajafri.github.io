@@ -7,6 +7,22 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor, Teaching Stream, in the Department of Economics at the University of Toronto. I received my Ph.D. in Economics from McMaster University.
+**Assistant Professor, Teaching Stream, University of Toronto**
 
-My research focuses on quantitative macroeconomics, particularly entrepreneurship, occupational choice, and household decision-making. I use heterogeneous-agent models to study how individual heterogeneity and economic policies shape aggregate economic outcomes.
+**Education:** Ph.D. in Economics, McMaster University
+
+**Contact:**
+
+Department of Economics, University of Toronto
+
+Max Gluskin House
+
+150 St. George Street
+
+Toronto, ON M5S 3G7
+
+**Email:** amatus.jafri@utoronto.ca
+
+**Research Interests:** Quantitative macroeconomics, entrepreneurship, heterogeneous-agent models, occupational choice, and household decision-making.
+
+**Teaching Interests:** Macroeconomics, international economics, and computational economics.
