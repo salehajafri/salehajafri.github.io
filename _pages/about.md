@@ -7,6 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. Candidate in Economics at McMaster University, currently on the job market.
+I am an Assistant Professor, Teaching Stream, in the Department of Economics at the University of Toronto. I received my Ph.D. in Economics from McMaster University.
 
-My research interests are in macroeconomics, with a focus on entrepreneurship, heterogeneous models and  occupational choice.
+My research focuses on quantitative macroeconomics, particularly entrepreneurship, occupational choice, and household decision-making. I use heterogeneous-agent models to study how individual heterogeneity and economic policies shape aggregate economic outcomes.
